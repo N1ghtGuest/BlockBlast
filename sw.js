@@ -1,5 +1,5 @@
 'use strict';
-const VERSION='v008';
+const VERSION='v009';
 const PREFIX='blockblast:'+self.registration.scope+':';
 const CACHE=PREFIX+VERSION;
 const base=self.registration.scope;
